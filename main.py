@@ -1,4 +1,4 @@
-"""Kitchen Perfumery entry: writes a beginner inspired-by Black Opium recipe.
+"""Kitchen Perfumery entry: writes the beginner inspired-by Black Opium recipe.
 
 Stdlib only, deterministic, no network/model/clock access.
 """
@@ -8,6 +8,7 @@ RECIPE = "Kitchen Black Opium (inspired-by, ~10g EDP)\nUse cosmetic-grade, skin-
 
 
 def main():
+    # Write the recipe as the single entry file.
     out_dir = "/output" if os.path.isdir("/output") else os.path.join(os.getcwd(), "output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8", newline="\n") as f:
